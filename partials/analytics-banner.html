@@ -1,0 +1,39 @@
+<div id="analyticsBanner" class="cookie-banner">
+  <div class="cookie-banner-icon">
+    <i data-lucide="shield" width="20" height="20"></i>
+  </div>
+  <div class="cookie-banner-body">
+    <span class="cookie-banner-title" data-i18n="settings_analytics_label"
+      >Yomi analytics</span
+    >
+    <p class="cookie-banner-text">
+      <span data-i18n="analytics_description">
+        Allow Yomi to measure visits using temporary browser storage.
+      </span>
+      <a
+        href="<%= page.endsWith('-de') ? '/privacy-de' : '/privacy' %>"
+        data-i18n="footer_privacy"
+        >Privacy</a
+      >
+    </p>
+  </div>
+  <div class="cookie-banner-actions">
+    <button
+      type="button"
+      id="acceptAnalyticsBtn"
+      class="btn-primary"
+      data-i18n="analytics_accept"
+    >
+      Accept
+    </button>
+    <button
+      type="button"
+      id="declineAnalyticsBtn"
+      class="cookie-decline"
+      data-i18n="analytics_decline"
+    >
+      Decline
+    </button>
+  </div>
+</div>
+<script type="module" src="/assets/js/analytics-consent.js"></script>

@@ -1,3 +1,11 @@
+.privacy-page {
+  width: 100%;
+}
+
+.legal-cell-label {
+  display: none;
+}
+
 .legal-card {
   width: 100%;
   max-width: 800px;
@@ -155,8 +163,59 @@
     font-size: 1.4rem;
   }
 
+  .privacy-page .legal-card {
+    overflow-wrap: anywhere;
+  }
+
   .legal-table th,
   .legal-table td {
     padding: 8px 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .privacy-page .legal-card {
+    padding-inline: 14px;
+  }
+
+  .privacy-page .legal-table th,
+  .privacy-page .legal-table td {
+    padding-inline: 6px;
+  }
+
+  .legal-cookie-table,
+  .legal-cookie-table tbody,
+  .legal-cookie-table tr,
+  .legal-cookie-table td {
+    display: block;
+  }
+
+  .legal-cookie-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .legal-cookie-table tbody {
+    display: grid;
+    gap: 8px;
+  }
+
+  .legal-cookie-table tbody tr {
+    padding: 4px 10px;
+    border: 1px solid var(--panel-border);
+    border-radius: 8px;
+  }
+
+  .privacy-page .legal-cookie-table td {
+    padding: 6px 0;
+    border: 0;
+  }
+
+  .legal-cell-label {
+    display: block;
+    font-weight: 600;
   }
 }

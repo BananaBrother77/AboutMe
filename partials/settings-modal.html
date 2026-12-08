@@ -70,15 +70,30 @@
         <div class="setting-row">
           <div class="setting-row-info">
             <i data-lucide="shield" width="18" height="18"></i>
-            <span class="setting-row-title" data-i18n="privacy_label"
-              >Analytics</span
+            <span
+              id="analyticsSettingLabel"
+              class="setting-row-title"
+              data-i18n="settings_analytics_label"
+              >Yomi analytics</span
             >
+            <span class="hint-icon" tabindex="0">
+              <i data-lucide="help-circle" width="16" height="16"></i>
+              <span
+                id="analyticsSettingDescription"
+                class="hint-tooltip"
+                data-i18n="analytics_description"
+                >Allow Yomi to measure visits using temporary browser storage.</span
+              >
+            </span>
           </div>
           <button
-            class="switch is-on"
+            type="button"
+            class="switch"
             id="privacyToggleBtn"
             role="switch"
-            aria-checked="true"
+            aria-checked="false"
+            aria-labelledby="analyticsSettingLabel"
+            aria-describedby="analyticsSettingDescription"
           ></button>
         </div>
       </div>

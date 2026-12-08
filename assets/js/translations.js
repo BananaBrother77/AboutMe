@@ -79,7 +79,11 @@ const translations = {
     settings_theme_title: 'Theme',
     settings_lang_title: 'Language',
     settings_privacy_title: 'Privacy',
-    privacy_label: 'Analytics',
+    settings_analytics_label: 'Yomi analytics',
+    analytics_description:
+      'Allow Yomi to measure visits using temporary browser storage.',
+    analytics_accept: 'Accept',
+    analytics_decline: 'Decline',
     settings_sync_theme: 'Sync theme across sites',
     settings_sync_theme_hint:
       'When enabled, your theme preference is shared across all BananaBrother77 websites via a cookie.',
@@ -117,11 +121,6 @@ const translations = {
     feedback_bullet_anon: 'Anonymous unless you choose to share contact',
     feedback_placeholder_text: "What's on your mind?",
     feedback_placeholder_contact: 'e.g. Discord username, email',
-    cookie_title: 'Privacy Notice',
-    cookie_text:
-      'This site uses Google Analytics for anonymous traffic measurement.',
-    cookie_accept: 'Accept',
-    cookie_decline: 'Decline',
     footer_terms: 'Terms',
     footer_privacy: 'Privacy',
   },
@@ -205,7 +204,11 @@ const translations = {
     settings_theme_title: 'Erscheinungsbild',
     settings_lang_title: 'Sprache',
     settings_privacy_title: 'Datenschutz',
-    privacy_label: 'Analysen',
+    settings_analytics_label: 'Yomi-Analyse',
+    analytics_description:
+      'Erlaube Yomi, Besuche mithilfe des temporären Browserspeichers zu messen.',
+    analytics_accept: 'Akzeptieren',
+    analytics_decline: 'Ablehnen',
     settings_sync_theme: 'Theme seitenübergreifend synchronisieren',
     settings_sync_theme_hint:
       'Wenn aktiviert, wird deine Theme-Auswahl auf allen BananaBrother77-Webseiten per Cookie geteilt.',
@@ -245,11 +248,6 @@ const translations = {
     feedback_bullet_anon: 'Anonym, es sei denn, du teilst deine Kontaktdaten',
     feedback_placeholder_text: 'Was liegt dir auf dem Herzen?',
     feedback_placeholder_contact: 'z.B. Discord-Name, E-Mail',
-    cookie_title: 'Datenschutzhinweis',
-    cookie_text:
-      'Diese Seite nutzt Google Analytics für anonyme Verkehrsmessung.',
-    cookie_accept: 'Akzeptieren',
-    cookie_decline: 'Ablehnen',
     footer_terms: 'AGB',
     footer_privacy: 'Datenschutz',
   },

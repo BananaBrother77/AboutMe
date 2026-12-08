@@ -26,7 +26,7 @@
   <body data-legal-lang="en">
     <%- include('navbar.html') %>
 
-    <main>
+    <main class="privacy-page">
       <article class="legal-card reveal">
         <a class="legal-back" href="/">
           <svg
@@ -73,15 +73,15 @@
           </svg>
           <span>Privacy Policy</span>
         </h1>
-        <p class="legal-updated">Last updated: 1 August 2026</p>
+        <p class="legal-updated">Last updated: 8 December 2026</p>
 
         <h2>1. Who runs this site</h2>
         <p>
           This personal website is run by an individual ("I", "me") in Germany.
           I decide why and how I process the data described here. Privacy
           questions and requests can be sent to
-          <a href="mailto:support@bananabrother77.dev"
-            >support@bananabrother77.dev</a
+          <a href="mailto:bananabrother77@coritan.gg"
+            >bananabrother77@coritan.gg</a
           >.
         </p>
 
@@ -103,11 +103,13 @@
                 </td>
               </tr>
               <tr>
-                <td>Google Analytics</td>
+                <td>Yomi analytics (optional)</td>
                 <td>
-                  Page path and query string, referrer, browser and device type,
-                  approximate location from IP, and cookies (<code>_ga</code>,
-                  <code>_ga_G-TJCCV8RPV4</code>, <code>_gid</code>).
+                  Yomi receives the page path, referrer, a random session ID
+                  and a page-view ID. It also sends periodic signals while the
+                  page is visible to measure session activity. Analytics
+                  requests expose your IP address and standard request headers
+                  to Yomi.
                 </td>
               </tr>
               <tr>
@@ -153,9 +155,7 @@
         <h2>3. Why it is used</h2>
         <ul>
           <li>to deliver pages and features you request</li>
-          <li>
-            to measure traffic and understand which parts of the site are used
-          </li>
+          <li>to measure visits and page use when you enable Yomi</li>
           <li>to detect abuse and enforce rate limits</li>
           <li>to handle feedback, support, and security reports</li>
           <li>
@@ -168,48 +168,62 @@
         <h2>4. Legal basis where the GDPR applies</h2>
         <p>
           Service security, feedback handling, and operation of requested
-          features rely on legitimate interests under GDPR Art. 6(1)(f). Google
-          Analytics relies on your consent (Art. 6(1)(a) GDPR, § 25 TTDSG),
-          which you give by accepting the cookie banner and can withdraw or
-          change at any time in the settings menu of any BananaBrother77
-          website. The optional theme-sync cookies also rely on your consent,
-          which you give by enabling the setting and can withdraw by disabling
-          it. Cloudflare Turnstile loads only on the feedback page and relies on
-          its own legitimate interest in bot detection.
+          features rely on legitimate interests under GDPR Art. 6(1)(f).
+          Yomi analytics relies on your consent under GDPR Art. 6(1)(a) and
+          § 25(1) TDDDG for access to browser storage. The
+          optional theme-sync cookies rely on your consent, which you give by
+          enabling the setting and can withdraw by disabling it. Cloudflare
+          Turnstile loads only on the feedback page and relies on its own
+          legitimate interest in bot detection.
         </p>
 
         <h2>5. Cookies and browser storage</h2>
         <div class="legal-table-wrap">
-          <table class="legal-table">
-            <thead>
-              <tr>
-                <th>Cookie</th>
-                <th>Purpose</th>
-                <th>Duration</th>
-                <th>Set by</th>
+          <table class="legal-table legal-cookie-table" role="table">
+            <thead role="rowgroup">
+              <tr role="row">
+                <th role="columnheader" scope="col">Cookie</th>
+                <th role="columnheader" scope="col">Purpose</th>
+                <th role="columnheader" scope="col">Duration</th>
+                <th role="columnheader" scope="col">Set by</th>
               </tr>
             </thead>
-            <tbody>
-              <tr>
-                <td>
-                  <code>_ga</code>, <code>_ga_G-TJCCV8RPV4</code>,
-                  <code>_gid</code>
+            <tbody role="rowgroup">
+              <tr role="row">
+                <td role="cell">
+                  <span class="legal-cell-label" aria-hidden="true">Cookie</span>
+                  <code>theme</code>
                 </td>
-                <td>Google Analytics tracking</td>
-                <td>Up to 2 years</td>
-                <td>Google Analytics</td>
+                <td role="cell">
+                  <span class="legal-cell-label" aria-hidden="true">Purpose</span>
+                  Cross-site theme sync (optional)
+                </td>
+                <td role="cell">
+                  <span class="legal-cell-label" aria-hidden="true">Duration</span>
+                  1 year
+                </td>
+                <td role="cell">
+                  <span class="legal-cell-label" aria-hidden="true">Set by</span>
+                  Me, only when you enable it
+                </td>
               </tr>
-              <tr>
-                <td><code>theme</code></td>
-                <td>Cross-site theme sync (optional)</td>
-                <td>1 year</td>
-                <td>Me, only when you enable it</td>
-              </tr>
-              <tr>
-                <td><code>syncTheme</code></td>
-                <td>Sync preference (optional)</td>
-                <td>1 year</td>
-                <td>Me, only when you enable it</td>
+              <tr role="row">
+                <td role="cell">
+                  <span class="legal-cell-label" aria-hidden="true">Cookie</span>
+                  <code>syncTheme</code>
+                </td>
+                <td role="cell">
+                  <span class="legal-cell-label" aria-hidden="true">Purpose</span>
+                  Sync preference (optional)
+                </td>
+                <td role="cell">
+                  <span class="legal-cell-label" aria-hidden="true">Duration</span>
+                  1 year
+                </td>
+                <td role="cell">
+                  <span class="legal-cell-label" aria-hidden="true">Set by</span>
+                  Me, only when you enable it
+                </td>
               </tr>
             </tbody>
           </table>
@@ -217,6 +231,12 @@
         <p>
           localStorage stores your theme, language, and sync preference. These
           are not cookies and are not automatically sent to me.
+        </p>
+        <p>
+          This site remembers your Yomi choice in localStorage. When enabled,
+          Yomi stores its session ID and queued page views in the tab's
+          sessionStorage. Yomi uses this storage without setting analytics
+          cookies. The script retries queued views for up to five minutes.
         </p>
 
         <h2>6. Who receives data</h2>
@@ -237,10 +257,10 @@
                 </td>
               </tr>
               <tr>
-                <td>Google Analytics</td>
+                <td>Yomi (MaximeriX)</td>
                 <td>
-                  Provides page view analytics. Receives page visits, device
-                  info, approximate location, and sets cookies.
+                  Hosts the analytics script and receives analytics events at
+                  <code>api.maximerix.dev</code> when you opt in.
                 </td>
               </tr>
               <tr>
@@ -266,31 +286,29 @@
         <p>
           Feedback submissions are kept in Discord while needed to handle the
           conversation or investigate abuse. You can ask me to delete a feedback
-          entry. I will remove it from Discord. Everything else, including
-          Google Analytics records, Cloudflare logs, and CDN logs, is not stored
-          on my server and is not under my control. Their retention is governed
-          by those services' own policies.
+          entry. I will remove it from Discord. Cloudflare and the other CDN
+          providers retain their logs according to their own policies.
         </p>
 
         <h2>8. Your choices and rights</h2>
         <p>
           You can ask to access or delete your feedback entry by emailing
-          <a href="mailto:support@bananabrother77.dev"
-            >support@bananabrother77.dev</a
+          <a href="mailto:bananabrother77@coritan.gg"
+            >bananabrother77@coritan.gg</a
           >. I can remove it from Discord, but I cannot delete data stored by
-          third parties (Google Analytics, Cloudflare, CDNs). Those services
+          third parties such as Cloudflare and other CDNs. Those services
           have their own policies and you would need to contact them or use
           their opt-out tools.
         </p>
         <p>
-          You can disable Google Analytics using the
-          <a href="https://tools.google.com/dlpage/gaoptout" target="_blank"
-            >Google Analytics opt-out browser add-on</a
-          >, or change your analytics choice at any time in the settings menu of
-          any BananaBrother77 website. You can disable the theme-sync cookie at
-          any time by unchecking the setting in the site's settings modal. You
-          can clear localStorage and cookies through your browser settings at
-          any time.
+          You can enable or withdraw consent for Yomi under Privacy in this
+          site's Settings. Turning Yomi off reloads the page and clears its
+          session storage.
+        </p>
+        <p>
+          You can disable the theme-sync cookie at any time by unchecking the
+          setting in the site's settings modal. You can clear localStorage and
+          cookies through your browser settings at any time.
         </p>
 
         <h2>9. Changes and contact</h2>
@@ -300,8 +318,8 @@
         </p>
         <p>
           Privacy questions and requests:
-          <a href="mailto:support@bananabrother77.dev"
-            >support@bananabrother77.dev</a
+          <a href="mailto:bananabrother77@coritan.gg"
+            >bananabrother77@coritan.gg</a
           >.
         </p>
       </article>

@@ -164,7 +164,7 @@
 }
 
 /* ============================================================
-   COOKIE BANNER
+   ANALYTICS BANNER
    ============================================================ */
 
 .cookie-banner {
@@ -228,6 +228,10 @@
   font-size: 0.8rem;
   color: var(--text-muted);
   margin: 0;
+}
+
+.cookie-banner-text a {
+  color: var(--accent-purple);
 }
 
 .cookie-banner-actions {
