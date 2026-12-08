@@ -103,16 +103,6 @@
                 </td>
               </tr>
               <tr>
-                <td>Yomi analytics (optional)</td>
-                <td>
-                  Yomi receives the page path, referrer, a random session ID
-                  and a page-view ID. It also sends periodic signals while the
-                  page is visible to measure session activity. Analytics
-                  requests expose your IP address and standard request headers
-                  to Yomi.
-                </td>
-              </tr>
-              <tr>
                 <td>Feedback form</td>
                 <td>
                   Category, rating, feedback text, optional contact info (email,
@@ -155,7 +145,6 @@
         <h2>3. Why it is used</h2>
         <ul>
           <li>to deliver pages and features you request</li>
-          <li>to measure visits and page use when you enable Yomi</li>
           <li>to detect abuse and enforce rate limits</li>
           <li>to handle feedback, support, and security reports</li>
           <li>
@@ -168,9 +157,7 @@
         <h2>4. Legal basis where the GDPR applies</h2>
         <p>
           Service security, feedback handling, and operation of requested
-          features rely on legitimate interests under GDPR Art. 6(1)(f).
-          Yomi analytics relies on your consent under GDPR Art. 6(1)(a) and
-          § 25(1) TDDDG for access to browser storage. The
+          features rely on legitimate interests under GDPR Art. 6(1)(f). The
           optional theme-sync cookies rely on your consent, which you give by
           enabling the setting and can withdraw by disabling it. Cloudflare
           Turnstile loads only on the feedback page and relies on its own
@@ -232,12 +219,6 @@
           localStorage stores your theme, language, and sync preference. These
           are not cookies and are not automatically sent to me.
         </p>
-        <p>
-          This site remembers your Yomi choice in localStorage. When enabled,
-          Yomi stores its session ID and queued page views in the tab's
-          sessionStorage. Yomi uses this storage without setting analytics
-          cookies. The script retries queued views for up to five minutes.
-        </p>
 
         <h2>6. Who receives data</h2>
         <div class="legal-table-wrap">
@@ -254,13 +235,6 @@
                 <td>
                   Provides CDN, DNS, DDoS protection, and Turnstile CAPTCHA.
                   Receives request data including your IP.
-                </td>
-              </tr>
-              <tr>
-                <td>Yomi (MaximeriX)</td>
-                <td>
-                  Hosts the analytics script and receives analytics events at
-                  <code>api.maximerix.dev</code> when you opt in.
                 </td>
               </tr>
               <tr>
@@ -299,11 +273,6 @@
           third parties such as Cloudflare and other CDNs. Those services
           have their own policies and you would need to contact them or use
           their opt-out tools.
-        </p>
-        <p>
-          You can enable or withdraw consent for Yomi under Privacy in this
-          site's Settings. Turning Yomi off reloads the page and clears its
-          session storage.
         </p>
         <p>
           You can disable the theme-sync cookie at any time by unchecking the

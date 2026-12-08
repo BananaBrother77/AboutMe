@@ -79,11 +79,6 @@ const translations = {
     settings_theme_title: 'Theme',
     settings_lang_title: 'Language',
     settings_privacy_title: 'Privacy',
-    settings_analytics_label: 'Yomi analytics',
-    analytics_description:
-      'Allow Yomi to measure visits using temporary browser storage.',
-    analytics_accept: 'Accept',
-    analytics_decline: 'Decline',
     settings_sync_theme: 'Sync theme across sites',
     settings_sync_theme_hint:
       'When enabled, your theme preference is shared across all BananaBrother77 websites via a cookie.',
@@ -204,11 +199,6 @@ const translations = {
     settings_theme_title: 'Erscheinungsbild',
     settings_lang_title: 'Sprache',
     settings_privacy_title: 'Datenschutz',
-    settings_analytics_label: 'Yomi-Analyse',
-    analytics_description:
-      'Erlaube Yomi, Besuche mithilfe des temporären Browserspeichers zu messen.',
-    analytics_accept: 'Akzeptieren',
-    analytics_decline: 'Ablehnen',
     settings_sync_theme: 'Theme seitenübergreifend synchronisieren',
     settings_sync_theme_hint:
       'Wenn aktiviert, wird deine Theme-Auswahl auf allen BananaBrother77-Webseiten per Cookie geteilt.',
