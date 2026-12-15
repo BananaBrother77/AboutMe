@@ -13,8 +13,11 @@ export function setRadius() {
   radiusEls.value.textContent =
     value === 0 ? getTranslation("settings_radius_default") : `${value}px`;
 
-  const radius = value === 0 ? 8 : value;
-  document.body.style.setProperty("--radius", `${radius}px`);
+  if (value === 0) {
+    document.body.style.removeProperty("--radius");
+  } else {
+    document.body.style.setProperty("--radius", `${value}px`);
+  }
 
   localStorage.setItem("banana-radius", value);
 }

@@ -53,7 +53,7 @@ AboutMe/
 ├── index.html                   # Main portfolio page
 ├── sitemap.xml
 ├── style.css                    # All styles (no inline CSS)
-└── wrangler.toml                # Cloudflare Pages config
+└── wrangler.jsonc               # Cloudflare Pages config
 ```
 
 ---
@@ -81,15 +81,15 @@ npm install
 npm run dev
 ```
 
-This uses Wrangler to serve the site with Cloudflare Pages emulation (including redirects and functions).
+This starts the Vite dev server (with the Cloudflare Vite plugin for local Cloudflare emulation). Open the URL Vite prints (usually http://localhost:5173/) for live reload/HMR.
 
-Alternatively, serve with any static file server:
+For a production-like check (built output served by Wrangler Pages, including redirects and functions), use:
 
 ```bash
-python -m http.server 8080
+npm run preview
 ```
 
-Then open http://localhost:8080/.
+This serves the built `dist/` on Wrangler's local port (commonly http://localhost:8788/). It does not live-reload source changes; rebuild to see updates.
 
 To deploy:
 
@@ -102,7 +102,7 @@ npm run deploy
 ## Deployment
 
 - Designed for static hosting via Cloudflare Pages
-- `wrangler.toml` configures the build output directory
+- `wrangler.jsonc` configures the Pages project
 - `_redirects` provides `/* /index.html 200` for SPA-style fallback
 - `sitemap.xml`, `humans.txt`, and favicon files ship as static assets
 
