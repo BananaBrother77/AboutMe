@@ -98,9 +98,12 @@
     --brand-node: #339933;
     --brand-cloudflare: #f38020;
     --brand-electron: #9feaf9;
+    --brand-tauri: #24c8db;
+    --brand-rust: #f74c00;
 
     /* Overlay */
     --overlay-dark: rgba(0, 0, 0, 0.85);
+    --overlay-backdrop: rgba(0, 0, 0, 0.6);
 
     /* Theme swatches */
     --swatch-default-bg: rgba(124, 88, 204, 0.1);
@@ -193,7 +196,7 @@ img {
 
 ::-webkit-scrollbar-thumb {
     background: var(--text-secondary);
-    border-radius: var(--radius, 4px);
+    border-radius: var(--radius, 8px);
 }
 
 .reveal {
@@ -235,7 +238,7 @@ body {
     -webkit-tap-highlight-color: transparent;
 }
 
-body:has(.settings-modal.show) {
+html:has(.settings-modal.show) {
     overflow: hidden;
 }
 
@@ -257,7 +260,7 @@ body:has(.settings-modal.show) {
     height: 64px;
     background: var(--bg-elevated);
     border: 2px solid var(--border);
-    border-radius: var(--radius, 20px);
+    border-radius: var(--radius, 8px);
     position: sticky;
     top: 24px;
     z-index: 100;
@@ -327,7 +330,7 @@ body:has(.settings-modal.show) {
 .panel {
     background: var(--surface);
     border: 2px solid var(--border);
-    border-radius: var(--radius, 20px);
+    border-radius: var(--radius, 8px);
 }
 
 .top-row {
@@ -414,7 +417,7 @@ body:has(.settings-modal.show) {
 .tech-icon {
     width: 40px;
     height: 40px;
-    border-radius: var(--radius, 10px);
+    border-radius: var(--radius, 8px);
     padding: 6px;
     background: color-mix(in srgb, var(--brand-color) 18%, transparent);
     border: 2px solid transparent;
@@ -443,7 +446,7 @@ body:has(.settings-modal.show) {
     padding: 10px 12px;
     background: var(--bg-elevated);
     border: 1px solid var(--border);
-    border-radius: var(--radius, 12px);
+    border-radius: var(--radius, 8px);
 }
 
 .stat-number {
@@ -467,7 +470,7 @@ body:has(.settings-modal.show) {
     height: 2px;
     background-color: var(--border);
     margin: 4px 0;
-    border-radius: var(--radius, 2px);
+    border-radius: var(--radius, 8px);
     flex-shrink: 0;
 }
 
@@ -527,7 +530,7 @@ body:has(.settings-modal.show) {
     padding: 8px 16px;
     background: var(--surface);
     border: 2px solid var(--border);
-    border-radius: var(--radius, 10px);
+    border-radius: var(--radius, 8px);
     color: var(--text);
     text-decoration: none;
     font-weight: 600;
@@ -587,7 +590,7 @@ body:has(.settings-modal.show) {
     padding: 28px;
     background: var(--surface);
     border: 2px solid var(--border);
-    border-radius: var(--radius, 20px);
+    border-radius: var(--radius, 8px);
     text-align: left;
     transition:
         transform 0.2s ease,
@@ -676,7 +679,7 @@ body:has(.settings-modal.show) {
     padding: 28px;
     background: var(--surface);
     border: 2px solid var(--border);
-    border-radius: var(--radius, 20px);
+    border-radius: var(--radius, 8px);
     text-align: left;
     transition:
         transform 0.2s ease,
@@ -697,7 +700,7 @@ body:has(.settings-modal.show) {
 .project-icon {
     width: 52px;
     height: 52px;
-    border-radius: var(--radius, 14px);
+    border-radius: var(--radius, 8px);
     background: var(--accent-tint);
     border: 2px solid var(--border);
     display: flex;
@@ -793,7 +796,7 @@ body:has(.settings-modal.show) {
 }
 
 .game-card {
-    border-radius: var(--radius, 20px);
+    border-radius: var(--radius, 8px);
     overflow: hidden;
     border: 2px solid var(--border);
     text-align: left;
@@ -870,7 +873,7 @@ body:has(.settings-modal.show) {
     align-items: center;
     gap: 8px;
     padding: 8px 16px;
-    border-radius: var(--radius, 10px);
+    border-radius: var(--radius, 8px);
     background: var(--accent);
     color: var(--btn-text);
     font-weight: 600;
@@ -927,7 +930,7 @@ body:has(.settings-modal.show) {
 .mcsh-logo {
     width: 80px;
     height: 80px;
-    border-radius: var(--radius, 16px);
+    border-radius: var(--radius, 8px);
     border: 2px solid var(--border);
     padding: 10px;
     background: var(--surface);
@@ -1081,7 +1084,7 @@ body:has(.settings-modal.show) {
     display: none;
     position: fixed;
     inset: 0;
-    background: ;
+    background: var(--overlay-backdrop);
     z-index: 9998;
 }
 
@@ -1094,9 +1097,9 @@ body:has(.settings-modal.show) {
 }
 
 .modal {
-    background: var(--bg-elevated);
+    background: var(--surface);
     border: 2px solid var(--border);
-    border-radius: var(--radius, 20px);
+    border-radius: var(--radius, 8px);
     padding: 32px;
     width: 100%;
     max-width: 480px;
@@ -1172,7 +1175,7 @@ body:has(.settings-modal.show) {
     -webkit-appearance: none;
     appearance: none;
     background: var(--border);
-    border-radius: var(--radius, 3px);
+    border-radius: var(--radius, 8px);
     cursor: pointer;
 }
 
@@ -1238,7 +1241,7 @@ body:has(.settings-modal.show) {
     align-items: center;
     justify-content: center;
     padding: 12px 8px;
-    border-radius: var(--radius, 12px);
+    border-radius: var(--radius, 8px);
     border: 2px solid transparent;
     background: var(--surface);
     color: var(--text-secondary);
@@ -1351,7 +1354,7 @@ body:has(.settings-modal.show) {
     gap: 12px;
     width: 100%;
     padding: 14px 18px;
-    border-radius: var(--radius, 12px);
+    border-radius: var(--radius, 8px);
     border: 2px solid var(--border);
     background: var(--surface);
     color: var(--text);
@@ -1408,7 +1411,7 @@ body:has(.settings-modal.show) {
     width: 20px;
     background-color: var(--surface);
     border: 1px solid var(--border-light);
-    border-radius: var(--radius, 6px);
+    border-radius: var(--radius, 8px);
     transition: all 0.2s ease;
 }
 
@@ -1484,7 +1487,7 @@ body:has(.settings-modal.show) {
     flex-shrink: 0;
     padding: 0;
     border: none;
-    border-radius: var(--radius, 13px);
+    border-radius: var(--radius, 8px);
     background: var(--border);
     cursor: pointer;
     transition: background-color 0.4s ease;
@@ -1753,7 +1756,7 @@ body:has(.settings-modal.show) {
     font-size: 0.85rem;
     font-weight: 600;
     padding: 8px 14px;
-    border-radius: var(--radius, 10px);
+    border-radius: var(--radius, 8px);
     cursor: pointer;
     transition:
         color 0.2s ease,

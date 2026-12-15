@@ -14,7 +14,7 @@
   background: var(--surface);
   backdrop-filter: blur(10px);
   border: 1px solid var(--border);
-  border-radius: var(--radius, 20px);
+  border-radius: var(--radius, 8px);
 }
 
 .legal-card h1 {
@@ -147,7 +147,7 @@
   .legal-card {
     padding: 24px 20px;
     margin: 20px 0;
-    border-radius: var(--radius, 14px);
+    border-radius: var(--radius, 8px);
   }
 
   .legal-card h1 {
