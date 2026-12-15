@@ -1,6 +1,4 @@
-/* ============================================================
-   FEEDBACK PAGE
-   ============================================================ */
+/* FEEDBACK PAGE */
 
 .form-group {
   margin-bottom: 20px;
@@ -12,7 +10,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.5px;
-  color: var(--text-muted);
+  color: var(--text-secondary);
   margin-bottom: 8px;
 }
 
@@ -37,26 +35,26 @@
   justify-content: center;
   gap: 4px;
   padding: 8px 8px;
-  background: var(--panel-bg);
-  border: 2px solid var(--panel-border);
+  background: var(--surface);
+  border: 2px solid var(--border);
   border-radius: var(--radius, 12px);
   cursor: pointer;
   transition: all 0.15s ease;
   font-size: 0.75rem;
   font-weight: 600;
-  color: var(--text-muted);
+  color: var(--text-secondary);
   min-width: 0;
 }
 
 .feedback-category:hover {
-  border-color: var(--text-muted);
+  border-color: var(--text-secondary);
   background: var(--hover-bg);
 }
 
 .feedback-category.selected {
-  border-color: var(--accent-purple);
-  background: var(--accent-focus-ring);
-  color: var(--text-muted-bright);
+  border-color: var(--accent);
+  background: var(--accent-tint);
+  color: var(--text-tertiary);
 }
 
 .cat-icon-banana {
@@ -81,7 +79,7 @@
   transition: all 0.15s ease;
   background: none;
   border: none;
-  color: var(--text-muted);
+  color: var(--text-secondary);
 }
 
 .star svg {
@@ -90,38 +88,36 @@
 }
 
 .star:hover {
-  color: var(--text-muted-bright);
+  color: var(--text-tertiary);
 }
 
 .star.filled {
-  color: var(--text-muted-bright);
+  color: var(--text-tertiary);
 }
 
 .feedback-textarea {
   width: 100%;
   min-height: 120px;
   resize: vertical;
-  background: var(--input-bg);
-  border: 1px solid var(--panel-border);
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: var(--radius, 12px);
   padding: 12px 15px;
-  color: var(--text-main);
+  color: var(--text);
   font-family: inherit;
   font-size: 1rem;
   transition:
-    border-color 0.2s,
-    box-shadow 0.2s;
+    border-color 0.2s;
 }
 
 .feedback-textarea:focus {
   outline: none;
-  border-color: var(--accent-purple);
-  box-shadow: 0 0 0 3px var(--accent-focus-ring);
+  border-color: var(--accent);
 }
 
 .char-hint {
   font-size: 0.75rem;
-  color: var(--text-muted);
+  color: var(--text-secondary);
   text-align: right;
   margin-top: 4px;
   opacity: 0.7;
@@ -129,22 +125,20 @@
 
 .feedback-input {
   width: 100%;
-  background: var(--input-bg);
-  border: 1px solid var(--panel-border);
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: var(--radius, 12px);
   padding: 12px 15px;
-  color: var(--text-main);
+  color: var(--text);
   font-family: inherit;
   font-size: 1rem;
   transition:
-    border-color 0.2s,
-    box-shadow 0.2s;
+    border-color 0.2s;
 }
 
 .feedback-input:focus {
   outline: none;
-  border-color: var(--accent-purple);
-  box-shadow: 0 0 0 3px var(--accent-focus-ring);
+  border-color: var(--accent);
 }
 
 .feedback-submit-wrapper {
@@ -182,8 +176,8 @@
   width: 72px;
   height: 72px;
   border-radius: 50%;
-  background: var(--accent-focus-ring);
-  border: 2px solid var(--accent-purple);
+  background: var(--accent-tint);
+  border: 2px solid var(--accent);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -193,20 +187,20 @@
 .success-icon svg {
   width: 36px;
   height: 36px;
-  color: var(--accent-purple);
+  color: var(--accent);
 }
 
 .success-title {
   font-size: 1.6rem;
   font-weight: 800;
-  color: var(--accent-purple);
+  color: var(--accent);
   text-transform: uppercase;
   letter-spacing: -1px;
 }
 
 .success-text {
   font-size: 1rem;
-  color: var(--text-muted);
+  color: var(--text-secondary);
   line-height: 1.5;
   max-width: 360px;
 }
@@ -216,9 +210,7 @@
   margin-top: 16px;
 }
 
-/* ============================================================
-   FEEDBACK PAGE LAYOUT
-   ============================================================ */
+/* FEEDBACK PAGE LAYOUT */
 
 .feedback-app {
   flex: 1;
@@ -226,11 +218,10 @@
   width: 100%;
   max-width: 1400px;
   margin: 0 auto;
-  background: var(--panel-bg);
+  background: var(--surface);
   backdrop-filter: blur(10px);
-  border: 1px solid var(--panel-border);
+  border: 1px solid var(--border);
   border-radius: var(--radius, 20px);
-  box-shadow: 0 10px 30px var(--shadow-md);
 }
 
 .feedback-left {
@@ -264,7 +255,7 @@
     align-items: center;
     width: 38%;
     flex-shrink: 0;
-    background: var(--bg-purple-light);
+    background: var(--bg-elevated);
     padding: 48px;
     text-align: left;
   }
@@ -282,23 +273,23 @@
     height: 120px;
     border-radius: 50%;
     object-fit: cover;
-    border: 1px solid var(--panel-border);
+    border: 1px solid var(--border);
     padding: 6px;
-    background: var(--panel-bg);
+    background: var(--surface);
     margin-bottom: 32px;
   }
 
   .feedback-title {
     font-size: 1.5rem;
     font-weight: 800;
-    color: var(--accent-purple);
+    color: var(--accent);
     text-transform: uppercase;
     letter-spacing: -1px;
     margin-bottom: 10px;
   }
 
   .feedback-left .feedback-desc {
-    color: var(--text-muted);
+    color: var(--text-secondary);
     font-size: 0.9rem;
     line-height: 1.5;
     margin-bottom: 36px;
@@ -315,14 +306,14 @@
     align-items: flex-start;
     gap: 10px;
     font-size: 0.85rem;
-    color: var(--text-muted);
+    color: var(--text-secondary);
     line-height: 1.5;
   }
 
   .feedback-bullet svg {
     width: 16px;
     height: 16px;
-    color: var(--accent-purple);
+    color: var(--accent);
     flex-shrink: 0;
     margin-top: 3px;
   }
@@ -330,7 +321,7 @@
   .feedback-right {
     flex: 1;
     padding: 48px;
-    border-left: 1px solid var(--panel-border);
+    border-left: 1px solid var(--border);
   }
 
   .feedback-right-inner {

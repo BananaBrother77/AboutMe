@@ -48,7 +48,7 @@ const translations = {
       'A Minecraft server status viewer that displays the live status of any server: online players, version, MOTD, and <a href="https://mcserverhost.com/" target="_blank" rel="noopener noreferrer">MCServerHost</a> node status.',
     project_view: 'View Project',
     project_bananadashboard_desc:
-      'A cross-platform desktop utility with system overview, live resource monitoring, file manager, process manager, themes, and more.',
+      'A desktop system dashboard built with Tauri. Think of it like a server dashboard (Pterodactyl, Cockpit) but for your local machine.',
     games_title: 'Favorite Games',
     game_minecraft_desc:
       'Surviving in endless worlds, building complex Redstone machines, and connecting with the community on servers',
@@ -171,7 +171,7 @@ const translations = {
       'Ein Minecraft-Server-Status-Viewer, der den Live-Status jedes Servers anzeigt: Online-Spieler, Version, MOTD und <a href="https://mcserverhost.com/" target="_blank" rel="noopener noreferrer">MCServerHost</a>-Knotenstatus.',
     project_view: 'Projekt anzeigen',
     project_bananadashboard_desc:
-      'Ein plattformübergreifendes Desktop-Tool mit Systemübersicht, Live-Ressourcenüberwachung, Dateimanager, Prozessmanager, Themes und mehr.',
+      'Ein Desktop-System-Dashboard, gebaut mit Tauri. Stell es dir wie ein Server-Dashboard (Pterodactyl, Cockpit) vor, aber für deinen lokalen Rechner.',
     games_title: 'Lieblingsspiele',
     game_minecraft_desc:
       'Überleben in unendlichen Welten, Bauen komplexer Redstone-Maschinen und Austausch mit der Community.',
