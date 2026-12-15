@@ -63,13 +63,13 @@ const translations = {
     game_hades_desc:
       'Battle out of hell, master godly powers, and experience a gripping story in this fast-paced rogue-like',
     mcsh_desc:
-      'MCServerHost alias MCSH is a premium quality minecraft server host, with tons of features, friendly people and even free servers.',
+      "I'm on the staff team at MCServerHost (MCSH), a Minecraft server hosting community I've really enjoyed being part of. Feel free to check it out if you're curious.",
     mcsh_stat_accounts: 'Total Accounts',
     mcsh_stat_active: 'Active Servers',
     mcsh_stat_players: 'Total Players',
     mcsh_stat_servers: 'Total Servers',
     mcsh_stat_created: 'Servers Created',
-    btn_discord: 'Join Discord',
+    btn_discord: 'Discord',
     btn_trustpilot: 'Trustpilot',
     footer_made: 'Made with',
     footer_and: 'and',
@@ -79,6 +79,9 @@ const translations = {
     settings_theme_title: 'Theme',
     settings_lang_title: 'Language',
     settings_privacy_title: 'Privacy',
+    settings_radius: 'Border Radius',
+    settings_radius_desc: 'Adjust the roundness of panels, buttons and cards.',
+    settings_radius_default: 'Default',
     settings_sync_theme: 'Sync theme across sites',
     settings_sync_theme_hint:
       'When enabled, your theme preference is shared across all BananaBrother77 websites via a cookie.',
@@ -95,7 +98,7 @@ const translations = {
     '404_btn_home': 'Go Home',
     '404_btn_reload': "Reload (Won't help)",
     '404_protip': "Pro Tip: I don't know, what did you expect?",
-    e404_heading: '— Page Not Found',
+    e404_heading: '| Page Not Found',
     feedback_title: 'Feedback',
     feedback_desc: 'Help me improve the site. All feedback is appreciated!',
     feedback_category: 'Category',
@@ -183,13 +186,13 @@ const translations = {
     game_celeste_desc:
       'Anspruchsvolles Präzisions-Platforming und eine wunderschöne, herzerwärmende Geschichte über Selbstfindung, und das alles beim Erklimmen eines mystischen Berges.',
     mcsh_desc:
-      'MCServerHost alias MCSH ist ein Premium-Minecraft-Server-Host mit vielen Funktionen, freundlichen Leuten und sogar kostenlosen Servern.',
+      'Ich bin im Team von MCServerHost (MCSH) aktiv, einer Minecraft-Server-Hosting-Community, in der ich mich sehr wohlfühle. Schau gerne vorbei, wenn du neugierig bist.',
     mcsh_stat_accounts: 'Konten insgesamt',
     mcsh_stat_active: 'Aktive Server',
     mcsh_stat_players: 'Spieler insgesamt',
     mcsh_stat_servers: 'Server insgesamt',
     mcsh_stat_created: 'Server erstellt',
-    btn_discord: 'Discord beitreten',
+    btn_discord: 'Discord',
     btn_trustpilot: 'Trustpilot',
     footer_made: 'Gemacht mit',
     footer_and: 'und',
@@ -199,6 +202,10 @@ const translations = {
     settings_theme_title: 'Erscheinungsbild',
     settings_lang_title: 'Sprache',
     settings_privacy_title: 'Datenschutz',
+    settings_radius: 'Randradius',
+    settings_radius_desc:
+      'Passe die Rundung von Panels, Buttons und Karten an.',
+    settings_radius_default: 'Standard',
     settings_sync_theme: 'Theme seitenübergreifend synchronisieren',
     settings_sync_theme_hint:
       'Wenn aktiviert, wird deine Theme-Auswahl auf allen BananaBrother77-Webseiten per Cookie geteilt.',
@@ -215,7 +222,7 @@ const translations = {
     '404_btn_home': 'Zur Startseite',
     '404_btn_reload': 'Neu laden (Hilft nicht)',
     '404_protip': 'Pro-Tipp: Keine Ahnung. Was hast du erwartet?',
-    e404_heading: '— Seite nicht gefunden',
+    e404_heading: '| Seite nicht gefunden',
     feedback_title: 'Feedback',
     feedback_desc:
       'Hilf mir, die Seite zu verbessern. Jedes Feedback ist willkommen!',

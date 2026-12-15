@@ -14,7 +14,7 @@
   background: var(--panel-bg);
   backdrop-filter: blur(10px);
   border: 1px solid var(--panel-border);
-  border-radius: 20px;
+  border-radius: var(--radius, 20px);
   box-shadow: 0 10px 30px var(--shadow-md);
 }
 
@@ -35,15 +35,7 @@
 }
 
 .legal-card h1 span {
-  background: linear-gradient(
-    135deg,
-    var(--grad-title-start) 0%,
-    var(--grad-title-end) 100%
-  );
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: transparent;
+  color: var(--accent-purple);
 }
 
 .legal-card .legal-updated {
@@ -156,7 +148,7 @@
   .legal-card {
     padding: 24px 20px;
     margin: 20px 0;
-    border-radius: 14px;
+    border-radius: var(--radius, 14px);
   }
 
   .legal-card h1 {
@@ -206,7 +198,7 @@
   .legal-cookie-table tbody tr {
     padding: 4px 10px;
     border: 1px solid var(--panel-border);
-    border-radius: 8px;
+    border-radius: var(--radius, 8px);
   }
 
   .privacy-page .legal-cookie-table td {

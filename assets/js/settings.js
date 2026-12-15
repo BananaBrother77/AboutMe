@@ -1,4 +1,5 @@
 import { toggleLanguage } from './translations.js';
+import { setRadius } from './radius.js';
 
 const settingsBtn = document.getElementById('settingsBtn');
 const settingsModal = document.getElementById('settingsModal');
@@ -72,6 +73,7 @@ function applyTheme(theme) {
 }
 
 applyTheme(savedTheme);
+setRadius();
 
 document.querySelectorAll('.theme-btn').forEach((btn) => {
   btn.addEventListener('click', () => applyTheme(btn.dataset.theme));

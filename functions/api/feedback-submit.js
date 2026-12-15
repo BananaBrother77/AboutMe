@@ -68,7 +68,7 @@ export async function onRequest(context) {
   }
 
   const embed = {
-    title: `New Feedback — ${data.category}`,
+    title: `New Feedback | ${data.category}`,
     color: 0x7c58cc,
     fields: [
       {
@@ -92,7 +92,7 @@ export async function onRequest(context) {
     timestamp: new Date().toISOString(),
   };
 
-  const threadName = `Feedback — ${data.category}`;
+  const threadName = `Feedback | ${data.category}`;
 
   const discordRes = await fetch(env.DISCORD_FEEDBACK_URL, {
     method: 'POST',
