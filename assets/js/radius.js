@@ -25,3 +25,5 @@ export function setRadius() {
 radiusEls.slider.value = localStorage.getItem("banana-radius") || "0";
 
 radiusEls.slider.addEventListener("input", setRadius);
+
+setRadius();
